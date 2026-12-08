@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: A6 landscape; margin: 0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    width: 148mm; height: 105mm;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #f7efe4; color: #3b2417;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .karte {
+    width: 132mm; height: 89mm;
+    background: #fffdf9; border: 1.2mm solid #3b2417; border-radius: 6mm;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 6mm; text-align: center;
+  }
+  h1 { font-size: 16pt; letter-spacing: .04em; }
+  .unter { font-style: italic; font-size: 9.5pt; opacity: .85; margin: 1.5mm 0 4mm; }
+  .qr { width: 26mm; height: 26mm; }
+  .hinweis { font-size: 8.5pt; margin-top: 3mm; opacity: .75; }
+</style>
+</head>
+<body>
+  <div class="karte">
+    <h1>Schokoladen-Tour Hamburg</h1>
+    <p class="unter">Für dich – ein Tag voller Schokolade, nur wir zwei.<br>
+    Scanne den Code und sieh, was dich erwartet.</p>
+    <img class="qr" src="qr.svg" alt="QR-Code">
+    <p class="hinweis">Einlösbar an einem Wochenende eurer Wahl · Kalorien sind an diesem Tag Wunschdenken</p>
+  </div>
+</body>
+</html>
