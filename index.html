@@ -11,12 +11,12 @@
 (function(){
   var parts = [];
   var done = 0;
-  for (var i = 0; i < 10; i++) {
+  for (var i = 0; i < 11; i++) {
     parts.push(null);
     (function(idx){
       fetch('i' + idx + '.txt').then(function(r){return r.text()}).then(function(t){
         parts[idx] = t; done++;
-        if (done === 10) {
+        if (done === 11) {
           document.open();
           document.write(parts.join(''));
           document.close();
