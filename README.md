@@ -1,6 +1,6 @@
 # Schokoladen-Tour Hamburg
 
-Private Geschenk-Tourenseite (statisch, mobile-first).
+Private Geschenk-Tourenseite (statisch, mobile-first). Alle Bilder sind als Base64 direkt in `index.html` eingebettet – die Seite besteht aus genau einer Datei.
 
 ## Live schalten (Vercel)
 1. Auf https://vercel.com/new das Repo `dietmardath/schoko-tour` importieren.
@@ -9,5 +9,5 @@ Private Geschenk-Tourenseite (statisch, mobile-first).
    Falls Vercel eine andere Subdomain vergibt: `qr.png` auf der Karte neu erzeugen (https://schoko-tour.vercel.app ersetzen durch die echte URL).
 
 ## Dateien
-- `index.html` – die Tourenseite
+- `index.html` – die Tourenseite (mit eingebetteten Bildern)
 - `karte.html` + `qr.png` – Quelle der druckfertigen Geschenkkarte (A6, PDF separat vorhanden)
